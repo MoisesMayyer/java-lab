@@ -2,6 +2,7 @@ package exercicios.a02_conditionals.ex06_area_figuras;
 
 import java.util.Scanner;
 
+
 public class AreaFiguras {
     public static void main(String[] args) {
         Scanner teclado = new Scanner(System.in);
