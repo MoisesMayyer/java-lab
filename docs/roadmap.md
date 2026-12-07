@@ -19,21 +19,21 @@ Objetivo: construir a base da linguagem Java para representar dados, realizar c�
 
 Objetivo: controlar o fluxo dos programas a partir de condições e expressões booleanas.
 
-- [ ] `if`, `else if` e `else`.
-- [ ] `switch`.
-- [ ] Operador ternário.
-- [ ] Condicionais aninhadas.
-- [ ] Expressões booleanas.
-- [ ] Comparação de valores e `String`.
+- [X] `if`, `else if` e `else`.
+- [X] `switch`.
+- [X] Operador ternário.
+- [X] Condicionais aninhadas.
+- [X] Expressões booleanas.
+- [X] Comparação de valores e `String`.
 
 ## 03 - Loops
 
 Objetivo: automatizar operações repetitivas e desenvolver a base para contagens, acumulações e simulações.
 
-- [ ] `for`, `while` e `do-while`.
-- [ ] `break` e `continue`.
-- [ ] Loops aninhados.
-- [ ] Contadores e acumuladores.
+- [X] `for`, `while` e `do-while`.
+- [X] `break` e `continue`.
+- [X] Loops aninhados.
+- [X] Contadores e acumuladores.
 
 ## 04 - Arrays
 
