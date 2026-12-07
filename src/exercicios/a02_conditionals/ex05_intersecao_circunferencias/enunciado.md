@@ -1,7 +1,5 @@
 # Exercício 05: Interseção de Circunferências
 
-**Dificuldade:** Difícil
-
 ## Enunciado
 
 Em um plano cartesiano, duas circunferências possuem posições e tamanhos independentes. Dependendo da distância entre seus centros e de seus raios, elas podem se tocar, se cruzar ou permanecer completamente separadas.

@@ -1,7 +1,5 @@
 # Exercício 06: Área de Figuras Geométricas
 
-**Dificuldade:** Fácil
-
 ## Enunciado
 
 Desenvolva um programa capaz de calcular a área de uma figura geométrica escolhida pelo usuário.

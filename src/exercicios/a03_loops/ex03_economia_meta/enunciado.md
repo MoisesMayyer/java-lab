@@ -1,7 +1,5 @@
 # Exercício 03: Simulação de Economia
 
-**Dificuldade:** Fácil
-
 ## Enunciado
 
 Desenvolva um programa que simule a economia mensal de uma pessoa até que ela alcance uma meta financeira.

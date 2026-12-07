@@ -1,7 +1,5 @@
 # Exercício 02: Análise de Notas
 
-**Dificuldade:** Fácil
-
 ## Enunciado
 
 Desenvolva um programa que leia notas de uma avaliação até que seja informado o valor `-1`, utilizado para encerrar a entrada.

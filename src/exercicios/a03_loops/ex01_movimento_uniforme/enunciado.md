@@ -1,7 +1,5 @@
 # Exercício 01: Simulação de Movimento Uniforme
 
-**Dificuldade:** Fácil
-
 ## Enunciado
 
 Um objeto se move em linha reta com velocidade constante. Desenvolva um programa que mostre a posição do objeto em intervalos regulares, desde o início da simulação até o tempo total definido.
