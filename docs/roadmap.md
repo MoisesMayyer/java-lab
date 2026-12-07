@@ -35,9 +35,13 @@ Objetivo: automatizar operações repetitivas e desenvolver a base para contagen
 - [X] Loops aninhados.
 - [X] Contadores e acumuladores.
 
-## 04 - Arrays
+## 04 - Arrays e Coleções
 
-Objetivo: armazenar e processar conjuntos de valores, incluindo estruturas vetoriais e matriciais.
+Objetivo: armazenar, organizar e processar conjuntos de dados com arrays, listas, conjuntos e mapas.
+
+Pasta dos exercícios: `src/exercicios/a04_arrays_e_colecoes`.
+
+### Arrays
 
 - [ ] Declaração e inicialização.
 - [ ] Índices e tamanho.
@@ -46,6 +50,19 @@ Objetivo: armazenar e processar conjuntos de valores, incluindo estruturas vetor
 - [ ] Vetores e matrizes.
 - [ ] Classe `Arrays`.
 - [ ] Introdução à busca e ordenação.
+
+### Coleções
+
+- [ ] `List` e `ArrayList`.
+- [ ] `LinkedList`.
+- [ ] `Set` e `HashSet`.
+- [ ] `Map` e `HashMap`.
+- [ ] `Queue` e `Deque`.
+- [ ] Generics.
+- [ ] `Iterator`.
+- [ ] `Comparable` e `Comparator`.
+- [ ] Expressões lambda.
+- [ ] Stream API.
 
 ## 05 - Methods
 
@@ -78,22 +95,7 @@ Objetivo: modelar entidades e relações de problemas matemáticos, físicos e c
 - [ ] `this` e `super`.
 - [ ] `Enum` e `Record`.
 
-## 07 - Collections
-
-Objetivo: escolher, organizar e processar coleções de dados com as principais abstrações da Java Collections Framework.
-
-- [ ] `List` e `ArrayList`.
-- [ ] `LinkedList`.
-- [ ] `Set` e `HashSet`.
-- [ ] `Map` e `HashMap`.
-- [ ] `Queue` e `Deque`.
-- [ ] Generics.
-- [ ] `Iterator`.
-- [ ] `Comparable` e `Comparator`.
-- [ ] Expressões lambda.
-- [ ] Stream API.
-
-## 08 - Exceptions
+## 07 - Exceptions
 
 Objetivo: tratar falhas de forma previsível e proteger o fluxo dos programas contra entradas e situações inválidas.
 
@@ -105,7 +107,7 @@ Objetivo: tratar falhas de forma previsível e proteger o fluxo dos programas co
 - [ ] `try-with-resources`.
 - [ ] Hierarquia de exceções.
 
-## 09 - Mini-projects
+## 08 - Mini-projects
 
 Objetivo: consolidar os fundamentos por meio de projetos aplicados à matemática, à física e à ciência da computação.
 
